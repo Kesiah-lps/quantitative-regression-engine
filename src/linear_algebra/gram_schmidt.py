@@ -16,6 +16,10 @@ def gram_schmidt(X):
     return Q, R
 
 
-       
 
-        
+
+
+
+
+
+
