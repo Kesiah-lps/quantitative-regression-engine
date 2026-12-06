@@ -97,7 +97,7 @@ class LinearRegression:
     def mean_squared_error(self, X, y):
 
         errors = self.residuals(X, y)
-
+        
         return np.mean(errors ** 2)
 
     def root_mean_squared_error(self, X, y):
