@@ -17,12 +17,12 @@ La méthode « naïve » (les équations normales, `β = (XᵀX)⁻¹Xᵀy`) inv
 
 | Étape | Notebook | Statut |
 |---|---|---|
-| 1. Gram-Schmidt | `01_gram_schmidt.ipynb` | ✅ codé à la main (`src/linear_algebra/gram_schmidt.py`) |
-| 2. Décomposition QR | `02_qr_decomposition.ipynb` | ✅ vérifiée (`X = QR`, `QᵀQ = I`), comparée à `np.linalg.qr` |
-| 3. Régression par QR | `03_linear_regression.ipynb` | ✅ classe `LinearRegression` qui résout `Rβ = Qᵀy` |
-| 4. Stabilité numérique | `04_numerical_stability.ipynb` | 🔜 équations normales, QR et SVD face à des facteurs corrélés |
-| 5. Données financières | `05_financial_data.ipynb` | 🔜 bêta et régressions sur de vrais rendements |
-| 6. ACP et facteurs | `06_pca_factor_analysis.ipynb` | 🔜 retrouver les facteurs cachés d'un marché |
+| 1. Gram-Schmidt | `01_gram_schmidt.ipynb` |  Fait (`src/linear_algebra/gram_schmidt.py`) |
+| 2. Décomposition QR | `02_qr_decomposition.ipynb` |  vérifiée (`X = QR`, `QᵀQ = I`), comparée à `np.linalg.qr` |
+| 3. Régression par QR | `03_linear_regression.ipynb` |  classe `LinearRegression` qui résout `Rβ = Qᵀy` |
+| 4. Stabilité numérique | `04_numerical_stability.ipynb` | (soon) équations normales, QR et SVD face à des facteurs corrélés 
+| 5. Données financières | `05_financial_data.ipynb` | (soon) bêta et régressions sur de vrais rendements |
+| 6. ACP et facteurs | `06_pca_factor_analysis.ipynb` | (soon) retrouver les facteurs cachés d'un marché |
 
 ## Ce qui fonctionne déjà
 
